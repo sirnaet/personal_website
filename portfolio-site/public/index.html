@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanaet Memusi | Software Engineer, Nairobi</title>
+<meta name="description" content="Brian Sanaet Memusi is an Informatics and Computer Science student at Strathmore University and a software engineer in Nairobi. Projects include a CBC school management system, Tendy and Fedha Smart.">
+<meta name="theme-color" content="#11161b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanaet Memusi | Software Engineer, Nairobi">
+<meta property="og:description" content="I build software for the classroom and the campus. React, TypeScript, Supabase, Python.">
+<meta property="og:image" content="https://sanaetmemusi-f7434.web.app/og-image.png">
+<meta property="og:url" content="https://sanaetmemusi-f7434.web.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2311161b'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23ff9a8b'%3ESM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Sanaet Memusi</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-label="Introduction">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="status">Open to software engineering internships</div>
+        <h1>I build software for the classroom and the campus.</h1>
+        <p class="lede">I am Brian Sanaet Memusi, an Informatics and Computer Science student at Strathmore University in Nairobi and a Collaborative Software Engineer at Hackeric Labs. I like turning messy, local problems into working systems.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="#projects">View projects</a>
+          <a class="btn btn-line" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="terminal" aria-hidden="true">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <div><span class="prompt">$</span> whoami</div>
+        <div class="out">brian sanaet memusi, nairobi</div>
+        <div><span class="prompt">$</span> cat focus.txt</div>
+        <div class="out">web apps, databases, applied ML</div>
+        <div><span class="prompt">$</span> ls projects/</div>
+        <div class="out">cbc-sms/&nbsp;&nbsp;tendy/&nbsp;&nbsp;coffee-recommender/&nbsp;&nbsp;fedha-smart/</div>
+        <div><span class="prompt">$</span> learning --now</div>
+        <div class="out">docker, kotlin, network security</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stripe" aria-hidden="true"></div>
+
+  <section class="projects" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Selected work</div>
+        <h2 id="projects-title">Projects</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="card card-main">
+          <div class="meta">Third-year project &middot; Strathmore University</div>
+          <h3>Unified CBC School Management System</h3>
+          <p>A school management system for Kenyan schools, designed around the Competency Based Curriculum. Four user roles (SuperAdmin, Administrator, Teacher and Parent) each get their own dashboard, and access is enforced inside the database rather than only in the interface.</p>
+          <dl class="facts">
+            <div><dt>18</dt><dd>tables, normalised to 3NF</dd></div>
+            <div><dt>4</dt><dd>roles with row-level security</dd></div>
+            <div><dt>EE &middot; ME &middot; AE &middot; BE</dt><dd>KICD four-point assessment scale</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>React.js</li><li>Supabase</li><li>PostgreSQL</li><li>NEMIS &amp; KNEC CBA</li>
+          </ul>
+        </article>
+
+        <div class="card-stack">
+          <article class="card">
+            <div class="meta">Personal project</div>
+            <h3>Tendy</h3>
+            <p>A university attendance tracker I built for myself. It logs attended and missed sessions, shows the attendance percentage for each unit and warns me when I am close to the absenteeism threshold.</p>
+            <ul class="tags"><li>Python</li><li>Firebase</li></ul>
+          </article>
+          <article class="card">
+            <div class="meta">In progress &middot; AI project</div>
+            <h3>Coffee recommender</h3>
+            <p>Suggests drinks from a 27-item menu using weighted-distance matching and k-means clusters. Next comes an Android chatbot in Kotlin that remembers past orders.</p>
+            <ul class="tags"><li>Python</li><li>k-means</li><li>Kotlin</li></ul>
+          </article>
+        </div>
+
+        <article class="card card-wide">
+          <div class="copy">
+            <div class="meta">Web app &middot; 23 commits on GitHub</div>
+            <h3>Fedha Smart</h3>
+            <p>A web app with a React and TypeScript frontend and a Supabase backend. Fedha is Swahili for money. The project includes charts for visualising data and PDF export of tables, and its interface is built from accessible Radix UI components styled with Tailwind CSS.</p>
+            <a class="btn btn-line" href="https://github.com/sirnaet/Fedha-Smart" rel="noopener">View the repository on GitHub</a>
+          </div>
+          <dl class="stack-list">
+            <div><dt>Frontend</dt><dd>React 18, TypeScript, Vite</dd></div>
+            <div><dt>Interface</dt><dd>Tailwind CSS, shadcn/ui, Radix UI</dd></div>
+            <div><dt>Data</dt><dd>Supabase, TanStack Query, Zod</dd></div>
+            <div><dt>Output</dt><dd>Recharts, jsPDF</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Where I have worked</div>
+        <h2 id="experience-title">Experience and education</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="when">Apr 2026 to now</div>
+          <div class="what">
+            <h3>Collaborative Software Engineer</h3>
+            <div class="org">Finesy Enterprise, Hackeric Labs &middot; Nairobi</div>
+            <p>Member of the R&amp;D team at an early-stage startup, working with the founder and other engineers on the projects the team takes on.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Student council</div>
+          <div class="what">
+            <h3>Event organiser</h3>
+            <div class="org">Strathmore University Student Council</div>
+            <p>Helped organise the class representatives gala, the dean's list gala and cultural week.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Education</div>
+          <div class="what">
+            <h3>Informatics and Computer Science</h3>
+            <div class="org">Strathmore University &middot; Nairobi</div>
+            <p>Coursework and personal study in Python, databases and machine learning. Currently learning German at A1 level.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Toolbox</div>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-col">
+          <h3>Languages</h3>
+          <ul><li>TypeScript</li><li>Python</li><li>C++ (computer graphics)</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-col">
+          <h3>Web and data</h3>
+          <ul><li>React.js</li><li>Supabase and PostgreSQL</li><li>Firebase</li><li>Row-level security design</li></ul>
+        </div>
+        <div class="skill-col">
+          <h3>Design and docs</h3>
+          <ul><li>Interactive wireframes</li><li>UML and ER diagrams</li><li>Mermaid and LucidChart</li><li>Technical writing</li></ul>
+        </div>
+        <div class="skill-col now">
+          <h3>Learning now</h3>
+          <ul><li>Docker</li><li>Kotlin for Android</li><li>Cisco cybersecurity courses</li><li>Embedded systems and IoT</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-copy">
+        <div class="eyebrow">Contact</div>
+        <h2 id="contact-title">Looking for an intern who ships? Let's talk.</h2>
+        <p>I am open to software engineering internships and to collaborations on education and student-tech projects. Email is the fastest way to reach me.</p>
+      </div>
+      <dl class="contact-list">
+        <div><dt>Email</dt><dd>brian.smemusi@gmail.com</dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/sirnaet" rel="noopener">github.com/sirnaet</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sanaet-memusi-a491692ab" rel="noopener" target="_blank">linkedin.com/in/sanaet-memusi-a491692ab</a></dd></div>
+      </dl>
+    </div>
+    <div class="stripe" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Brian Sanaet Memusi</span>
+    <span>Nairobi, Kenya</span>
+  </div>
+</footer>
+</body>
+</html>
